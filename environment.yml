@@ -1,0 +1,7 @@
+name: spring-app
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - cadquery
+  - streamlit
